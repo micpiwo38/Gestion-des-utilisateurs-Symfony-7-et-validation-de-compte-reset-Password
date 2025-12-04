@@ -36,6 +36,7 @@ try {
 
     <div class="container mt-4">
         <h1 class="text-info">Liste des produits</h1>
+        <h2 class="text-success">La nouvelle branche dev_1</h2>
         <a href="ajouter_produit.php" class="btn btn-success mb-4">Ajouter un produit</a>
 
         <?php
