@@ -112,8 +112,7 @@ try {
                                 <div class="text-muted">Aucune image.</div>
                             <?php endif; ?>
 
-                            <a href="details_produit.php?id_produit=<?= $current_row['id_produit'] ?>"
-                                class="btn btn-info mt-3">Détails</a>
+                            <a href="details_produit.php?id_produit=<?= $current_row['id_produit'] ?>" class="btn btn-info mt-3">Détails</a>
                         </div>
                     </div>
             <?php
